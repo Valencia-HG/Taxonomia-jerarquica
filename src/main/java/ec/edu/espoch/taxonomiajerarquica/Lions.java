@@ -8,6 +8,26 @@ package ec.edu.espoch.taxonomiajerarquica;
  *
  * @author PC-02
  */
-public class Lions {
-    
+public class Lions extends Felines {
+
+    @Override
+    public String getScientificName() {
+        return "panthera leo";
+    }
+
+    @Override
+    public String getSound() {
+        return "roaring";
+    }
+
+    @Override
+    public String getFood() {
+        return "carnivorous";
+    }
+
+    @Override
+    public String getHabit() {
+        return "grassland";
+    }
+
 }

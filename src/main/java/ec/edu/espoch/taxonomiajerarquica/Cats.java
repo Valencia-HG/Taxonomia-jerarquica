@@ -8,6 +8,26 @@ package ec.edu.espoch.taxonomiajerarquica;
  *
  * @author PC-02
  */
-public class Cats {
-    
+public class Cats extends Felines {
+
+    @Override
+    public String getScientificName() {
+        return "felis silvestris catus";
+    }
+
+    @Override
+    public String getSound() {
+        return "meowing";
+    }
+
+    @Override
+    public String getFood() {
+        return "mice";
+    }
+
+    @Override
+    public String getHabit() {
+        return "domestic";
+    }
+
 }

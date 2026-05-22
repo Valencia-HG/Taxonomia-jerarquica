@@ -8,6 +8,26 @@ package ec.edu.espoch.taxonomiajerarquica;
  *
  * @author PC-02
  */
-public class Wolves {
-    
+public class Wolves extends Canids {
+
+    @Override
+    public String getScientificName() {
+        return "canis lupus";
+    }
+
+    @Override
+    public String getSound() {
+        return "howling";
+    }
+
+    @Override
+    public String getFood() {
+        return "carnivorous";
+    }
+
+    @Override
+    public String getHabit() {
+        return "forest";
+    }
+
 }
